@@ -7,3 +7,5 @@ node_modules/
 *.swo
 final.csv
 transcripts/
+batch-progress.json
+questions-viewer.html
