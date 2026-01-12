@@ -1,0 +1,28 @@
+{
+  "name": "auto-quiz",
+  "version": "1.0.0",
+  "description": "Automated quiz generation system from educational materials (PPT/Markdown)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "batch": "node batch-process.js",
+    "test": "node tests/test-extract.js",
+    "test:transcript": "node tests/test-transcript.js",
+    "generate:html": "node generate-html.js"
+  },
+  "keywords": [
+    "quiz",
+    "automation",
+    "qwen",
+    "llm",
+    "ppt"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^4.77.0",
+    "dotenv": "^16.4.5",
+    "pptx2json": "^0.0.10"
+  }
+}
